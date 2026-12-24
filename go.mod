@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	webtyp.com/fmt v1.0.2
-	webtyp.com/lang v0.1.27
+	webtyp.com/lang v0.1.28
 )
 
 require (
